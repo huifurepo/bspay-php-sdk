@@ -5,6 +5,10 @@ namespace BsPaySdk\enums;
 class FunctionCodeEnum
 {
     /**
+     * 支付宝分期前置营销接口
+     */
+    static $V3_MARKETING_PRE_QUERY = 'v3/marketing/pre/query';
+    /**
      * 开票商品修改
      */
     static $V2_INVOICE_MANAGE_GOODS_MODIFY = 'v2/invoice/manage/goods/modify';
@@ -995,7 +999,7 @@ class FunctionCodeEnum
      */
     static $V2_MERCHANT_URL_FORWARD = 'v2/merchant/url/forward';
     /**
-     * 商户微信支付宝ID查询
+     * 商户AT商户号查询
      */
     static $V2_MERCHANT_BUSI_MERCODE_QUERY = 'v2/merchant/busi/mercode/query';
     /**

@@ -78,15 +78,15 @@ function getExtendInfos() {
     // 个人证件有效期到期日
     $extendInfoMap["cert_end_date"]= "20260504";
     // 设备信息域
-    $extendInfoMap["trx_device_info"]= getB56bfbeeE390414999542cc647b3ed9a();
+    $extendInfoMap["trx_device_info"]= get8dc88d26811448e0A94c25ccffea1dd7();
     // 风控信息
-    $extendInfoMap["risk_info"]= getF494b2e9E5cf4fe592d8Fa81cc893071();
+    $extendInfoMap["risk_info"]= get91acf9e1D5fd42d3B0bc9859d3e7e1c8();
     // 代扣绑卡类型
     // $extendInfoMap["binding_card_type"]= "";
     return $extendInfoMap;
 }
 
-function getB56bfbeeE390414999542cc647b3ed9a() {
+function get8dc88d26811448e0A94c25ccffea1dd7() {
     $dto = array();
     // 银行预留手机号
     $dto["trx_mobile_num"] = "15556622368";
@@ -110,7 +110,7 @@ function getB56bfbeeE390414999542cc647b3ed9a() {
     return $dto;
 }
 
-function getF494b2e9E5cf4fe592d8Fa81cc893071() {
+function get91acf9e1D5fd42d3B0bc9859d3e7e1c8() {
     $dto = array();
     // IP类型
     $dto["ip_type"] = "04";

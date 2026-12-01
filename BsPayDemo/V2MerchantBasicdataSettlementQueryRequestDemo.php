@@ -57,10 +57,6 @@ function getExtendInfos() {
     $extendInfoMap["page_num"]= "1";
     // 交易状态
     $extendInfoMap["trans_stat"]= "I";
-    // 排序字段
-    $extendInfoMap["sort_column"]= "10";
-    // 排序顺序
-    $extendInfoMap["sort_order"]= "DESC";
     return $extendInfoMap;
 }
 

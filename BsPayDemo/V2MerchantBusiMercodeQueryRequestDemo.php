@@ -1,7 +1,7 @@
 <?php
 
 /**
- * 商户微信支付宝ID查询 - 示例
+ * 商户AT商户号查询 - 示例
  *
  * @author sdk-generator
  * @Description
@@ -25,6 +25,8 @@ $request->setReqDate(date("Ymd"));
 $request->setReqSeqId(date("YmdHis").mt_rand());
 // 入驻通道类型
 $request->setPayWay("A");
+// 费率类型
+$request->setFeeType("02");
 
 // 设置非必填字段
 $extendInfoMap = getExtendInfos();
@@ -47,8 +49,6 @@ if (!$result || $result->isError()) {  //失败处理
 function getExtendInfos() {
     // 设置非必填字段
     $extendInfoMap = array();
-    // 费率类型
-    $extendInfoMap["fee_type"]= "02";
     return $extendInfoMap;
 }
 

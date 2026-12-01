@@ -82,9 +82,9 @@ class V2InvoiceOpenRequest extends BaseRequest
      */
     private $estateLease;
     /**
-     * 交易订单信息jsonObject格式，订单信息（乐企联用，AT联用模式必填）
+     * 交易订单信息jsonArray格式，订单信息（乐企联用，AT联用模式必填）
      */
-    private $orderInfo;
+    private $orderInfos;
 
     public function getFunctionCode() {
         return FunctionCodeEnum::$V2_INVOICE_OPEN;
@@ -227,12 +227,12 @@ class V2InvoiceOpenRequest extends BaseRequest
         $this->estateLease = $estateLease;
     }
 
-    public function getOrderInfo() {
-        return $this->orderInfo;
+    public function getOrderInfos() {
+        return $this->orderInfos;
     }
 
-    public function setOrderInfo($orderInfo) {
-        $this->orderInfo = $orderInfo;
+    public function setOrderInfos($orderInfos) {
+        $this->orderInfos = $orderInfos;
     }
 
 }

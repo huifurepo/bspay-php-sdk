@@ -26,7 +26,7 @@ $request->setReqDate(date("Ymd"));
 // 渠道商/商户汇付Id
 $request->setUpperHuifuId("6666000003084836");
 // 签约人信息当电子回单配置开关为开通时必填;当用户升级LV3，并且开通 取现、余额支付、账户充值或者延迟支付任一功能时必填
-// $request->setSignUserInfo(get924a19609f8548539bbf4f57831ff987());
+// $request->setSignUserInfo(get98f44e7502d64c44Acbe2e78aeeeb056());
 
 // 设置非必填字段
 $extendInfoMap = getExtendInfos();
@@ -50,35 +50,35 @@ function getExtendInfos() {
     // 设置非必填字段
     $extendInfoMap = array();
     // 结算信息配置列表
-    $extendInfoMap["settle_config_list"]= get4dbc3de7C40b40c19d9c388f682890cd();
+    $extendInfoMap["settle_config_list"]= getDcd77d30B0a84de78cfb0340bde454b7();
     // 结算卡信息
-    $extendInfoMap["card_info"]= get56624ee8Ad9c4a5e889dA1cef8a18df0();
+    $extendInfoMap["card_info"]= get0d83af7d9c0042838e6a86506d091966();
     // 取现配置列表
-    $extendInfoMap["cash_config"]= getEac9fc516d8043c7B4441403898d4a43();
+    $extendInfoMap["cash_config"]= get9c30e6a7120c48a8A2d5804f4d9865a1();
     // 文件列表
-    $extendInfoMap["file_list"]= getD417123084fc4ce7B3fd588055896555();
+    $extendInfoMap["file_list"]= getE6424c90E0304bdd81a2A222547b1367();
     // 延迟入账开关
     // $extendInfoMap["delay_flag"]= "";
     // 斗拱e账户功能配置
-    $extendInfoMap["elec_acct_config"]= getC61ddd2a04ab44949196F7f8f601236b();
+    $extendInfoMap["elec_acct_config"]= get9d627af4779a408cAe39Feff8caaa2de();
     // 异步请求地址
     $extendInfoMap["async_return_url"]= "";
     // 电子回单配置
-    // $extendInfoMap["elec_receipt_config"]= get819f4c0899454f319bd5490871308232();
+    // $extendInfoMap["elec_receipt_config"]= getCd4be4c5131b4f86Bc2c684e8357d8e6();
     // 用户等级
     // $extendInfoMap["account_level"]= "";
     // 余额支付配置
-    // $extendInfoMap["balance_pay_config"]= get0af3c352800349c7A575274a27a69beb();
+    // $extendInfoMap["balance_pay_config"]= get6efcc68a6fac4d048dc60b352502fce3();
     // 账户充值配置
-    // $extendInfoMap["account_recharge_config"]= getBd4053a468264a5b9fd5C0cc33a860de();
+    // $extendInfoMap["account_recharge_config"]= getC0810d59417543a59439854e99ba0682();
     // 延迟交易配置
-    // $extendInfoMap["delay_pay_config"]= getDc0ef2d528094355855e6039e235bce1();
+    // $extendInfoMap["delay_pay_config"]= get48b28b95C9764c13B400F0aa9f406170();
     // 协议信息实体
-    // $extendInfoMap["agreement_info"]= getE6cbc075Db3247349f5eCcb33fdb561d();
+    // $extendInfoMap["agreement_info"]= get328f1f837619438b9a2aF57034901bed();
     return $extendInfoMap;
 }
 
-function get4dbc3de7C40b40c19d9c388f682890cd() {
+function getDcd77d30B0a84de78cfb0340bde454b7() {
     $dto = array();
     // 结算周期
     $dto["settle_cycle"] = "D1";
@@ -116,7 +116,7 @@ function get4dbc3de7C40b40c19d9c388f682890cd() {
     return json_encode($dtoList,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function get56624ee8Ad9c4a5e889dA1cef8a18df0() {
+function get0d83af7d9c0042838e6a86506d091966() {
     $dto = array();
     // 卡类型
     $dto["card_type"] = "0";
@@ -148,7 +148,7 @@ function get56624ee8Ad9c4a5e889dA1cef8a18df0() {
     return json_encode($dto,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function getEac9fc516d8043c7B4441403898d4a43() {
+function get9c30e6a7120c48a8A2d5804f4d9865a1() {
     $dto = array();
     // 提现手续费（固定/元）fix_amt与fee_rate至少填写一项， 需保留小数点后两位，不收费请填写0.00；&lt;font color&#x3D;&quot;green&quot;&gt;示例值：1.00&lt;/font&gt;注：当cash_type&#x3D;D1时为节假日取现手续费
     $dto["fix_amt"] = "0.03";
@@ -174,7 +174,7 @@ function getEac9fc516d8043c7B4441403898d4a43() {
     return json_encode($dtoList,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function getD417123084fc4ce7B3fd588055896555() {
+function getE6424c90E0304bdd81a2A222547b1367() {
     $dto = array();
     // 文件类型
     $dto["file_type"] = "F02";
@@ -188,7 +188,7 @@ function getD417123084fc4ce7B3fd588055896555() {
     return json_encode($dtoList,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function get32f52ad06c8a4ea1Ae728edf893a0490() {
+function get6b4009a1443b43e79a0d3e9ad46bfcc1() {
     $dto = array();
     // 银行所在省
     $dto["prov_id"] = "440000";
@@ -220,7 +220,7 @@ function get32f52ad06c8a4ea1Ae728edf893a0490() {
     return json_encode($dtoList,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function getC61ddd2a04ab44949196F7f8f601236b() {
+function get9d627af4779a408cAe39Feff8caaa2de() {
     $dto = array();
     // 电子账户开关
     $dto["switch_state"] = "1";
@@ -235,7 +235,7 @@ function getC61ddd2a04ab44949196F7f8f601236b() {
     // 签约成功标志
     $dto["sign_success_flag"] = "Y";
     // 银行卡信息
-    $dto["elec_card_list"] = get32f52ad06c8a4ea1Ae728edf893a0490();
+    $dto["elec_card_list"] = get6b4009a1443b43e79a0d3e9ad46bfcc1();
     // 用户类型
     // $dto["user_type"] = "";
     // 中信签约短信流水号
@@ -244,7 +244,7 @@ function getC61ddd2a04ab44949196F7f8f601236b() {
     return json_encode($dto,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function get819f4c0899454f319bd5490871308232() {
+function getCd4be4c5131b4f86Bc2c684e8357d8e6() {
     $dto = array();
     // 电子回单开关
     // $dto["switch_state"] = "test";
@@ -252,7 +252,7 @@ function get819f4c0899454f319bd5490871308232() {
     return json_encode($dto,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function get924a19609f8548539bbf4f57831ff987() {
+function get98f44e7502d64c44Acbe2e78aeeeb056() {
     $dto = array();
     // 签约人类型
     // $dto["type"] = "test";
@@ -266,7 +266,7 @@ function get924a19609f8548539bbf4f57831ff987() {
     return json_encode($dto,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function get0af3c352800349c7A575274a27a69beb() {
+function get6efcc68a6fac4d048dc60b352502fce3() {
     $dto = array();
     // 手续费(%)
     // $dto["fee_rate"] = "test";
@@ -284,7 +284,7 @@ function get0af3c352800349c7A575274a27a69beb() {
     return json_encode($dto,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function getBd4053a468264a5b9fd5C0cc33a860de() {
+function getC0810d59417543a59439854e99ba0682() {
     $dto = array();
     // 手续费(%)
     // $dto["fee_rate"] = "test";
@@ -300,7 +300,7 @@ function getBd4053a468264a5b9fd5C0cc33a860de() {
     return json_encode($dto,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function getDc0ef2d528094355855e6039e235bce1() {
+function get48b28b95C9764c13B400F0aa9f406170() {
     $dto = array();
     // 开通状态
     // $dto["switch_state"] = "test";
@@ -308,7 +308,7 @@ function getDc0ef2d528094355855e6039e235bce1() {
     return json_encode($dto,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);
 }
 
-function getE6cbc075Db3247349f5eCcb33fdb561d() {
+function get328f1f837619438b9a2aF57034901bed() {
     $dto = array();
     // 协议类型
     // $dto["agreement_type"] = "test";

@@ -5,7 +5,7 @@ namespace BsPaySdk\request;
 use BsPaySdk\enums\FunctionCodeEnum;
 
 /**
- * 商户微信支付宝ID查询
+ * 商户AT商户号查询
  *
  * @author sdk-generator
  * @Description
@@ -29,6 +29,10 @@ class V2MerchantBusiMercodeQueryRequest extends BaseRequest
      * 入驻通道类型
      */
     private $payWay;
+    /**
+     * 费率类型
+     */
+    private $feeType;
 
     public function getFunctionCode() {
         return FunctionCodeEnum::$V2_MERCHANT_BUSI_MERCODE_QUERY;
@@ -65,6 +69,14 @@ class V2MerchantBusiMercodeQueryRequest extends BaseRequest
 
     public function setPayWay($payWay) {
         $this->payWay = $payWay;
+    }
+
+    public function getFeeType() {
+        return $this->feeType;
+    }
+
+    public function setFeeType($feeType) {
+        $this->feeType = $feeType;
     }
 
 }
